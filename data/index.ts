@@ -16,7 +16,6 @@ const sec = wanderlyData.WanderlyTravel.sections;
 export type WanderlyBrandData = typeof sec.Brand.variants.WanderlyBrand1;
 export type WanderlyHeaderData = typeof sec.Header.variants.WanderlyHeader1;
 export type WanderlyBannerData = typeof sec.Banner.variants.WanderlyBanner1;
-export type WanderlyStatsData = typeof sec.Stats.variants.WanderlyStats1;
 export type WanderlyAboutData = typeof sec.AboutSection.variants.WanderlyAbout1;
 export type WanderlyDestinationsData = typeof sec.Destinations.variants.WanderlyDestinations1;
 export type WanderlyPackagesData = typeof sec.Packages.variants.WanderlyPackages1;
@@ -29,7 +28,6 @@ export const site = {
   brand: sec.Brand.variants.WanderlyBrand1,
   navbar: sec.Header.variants.WanderlyHeader1,
   banner: sec.Banner.variants.WanderlyBanner1,
-  stats: sec.Stats.variants.WanderlyStats1,
   about: sec.AboutSection.variants.WanderlyAbout1,
   destinations: sec.Destinations.variants.WanderlyDestinations1,
   packages: sec.Packages.variants.WanderlyPackages1,

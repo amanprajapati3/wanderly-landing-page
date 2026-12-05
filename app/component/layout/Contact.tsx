@@ -1,15 +1,12 @@
 "use client";
 
-import {
-  useState,
-  type ChangeEvent,
-  type FormEvent,
-} from "react";
+import { useState, type ChangeEvent, type FormEvent } from "react";
 import { LuArrowRight } from "react-icons/lu";
 import { site, type SectionProps, type WanderlyContactData } from "@/data";
 import { iconMap } from "../common/IconMap";
 import SectionBadge from "../common/SectionBadge";
 import swipe from "../common/ButtonSwipe.module.css";
+import Image from "next/image";
 
 const inputClass =
   "w-full rounded-lg border border-transparent bg-white px-4 py-3 text-sm text-[#0B1F4B] shadow-sm outline-none transition-all duration-300 placeholder:text-slate-400 hover:border-orange-300 focus:border-orange-400 focus:ring-2 focus:ring-orange-200";
@@ -55,15 +52,15 @@ export default function Contact({
   };
 
   return (
-    <section
-      id="contact"
-      className={`bg-sky-50 py-10 md:py-14 ${className}`}
-    >
+    <section id="contact" className={`bg-sky-50 py-10 md:py-14 ${className}`}>
       <div
         className={`mx-auto grid max-w-[1300px] items-stretch gap-8 px-5 sm:px-8 md:grid-cols-2 lg:gap-12 lg:px-12 ${contentClassName}`}
       >
         {/* Info */}
-        <div data-reveal="left" className="flex flex-col text-center md:text-left">
+        <div
+          data-reveal="left"
+          className="flex flex-col text-center md:text-left"
+        >
           <SectionBadge
             label={badge}
             className="justify-center md:justify-start"
@@ -76,10 +73,14 @@ export default function Contact({
           </p>
 
           <div className="relative mt-6 min-h-[280px] flex-1 overflow-hidden rounded-2xl">
-            <img
+            <Image
               src={bgImage}
               alt=""
               aria-hidden="true"
+              width={1920}
+              height={1080}
+              sizes="(max-width: 640px) 100vw, 50vw"
+              quality={90}
               className="absolute inset-0 h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-[#0B1F4B]/75" />
@@ -209,7 +210,7 @@ export default function Contact({
 
           <button
             type="submit"
-            className={`${swipe.btnSwipe} group/btn mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-orange-500 px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg`}
+            className={`${swipe.btnSwipe} group/btn cursor-pointer mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-orange-500 px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg`}
           >
             {buttonLabel}
             <LuArrowRight className="text-base transition-transform duration-300 group-hover/btn:translate-x-1.5" />

@@ -33,8 +33,7 @@
               { "id": "3", "label": "Destinations", "href": "#destinations" },
               { "id": "4", "label": "Packages", "href": "#packages" },
               { "id": "5", "label": "Testimonials", "href": "#testimonials" },
-              { "id": "6", "label": "FAQ", "href": "#faq" },
-              { "id": "7", "label": "Contact", "href": "#contact" }
+              { "id": "6", "label": "FAQ", "href": "#faq" }
             ],
             "ctaLabel": "Book a Trip",
             "ctaHref": "#contact"
@@ -86,38 +85,6 @@
           }
         }
       },
-      "Stats": {
-        "variants": {
-          "WanderlyStats1": {
-            "stats": [
-              {
-                "id": "1",
-                "icon": "LuGlobe",
-                "value": "100+",
-                "label": "Destinations"
-              },
-              {
-                "id": "2",
-                "icon": "LuBriefcase",
-                "value": "50K+",
-                "label": "Happy Travelers"
-              },
-              {
-                "id": "3",
-                "icon": "LuShieldCheck",
-                "value": "100%",
-                "label": "Secure Booking"
-              },
-              {
-                "id": "4",
-                "icon": "LuHeadset",
-                "value": "24/7",
-                "label": "Travel Support"
-              }
-            ]
-          }
-        }
-      },
       "AboutSection": {
         "variants": {
           "WanderlyAbout1": {
@@ -147,7 +114,7 @@
               }
             ],
             "mainImage": {
-              "src": "/about-main.webp",
+              "src": "/destination-paris.webp",
               "alt": "Eiffel Tower in Paris"
             },
             "smallImage": {

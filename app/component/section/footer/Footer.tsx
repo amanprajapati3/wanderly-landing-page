@@ -2,6 +2,8 @@
 
 import type { IconType } from "react-icons";
 import { LuMail, LuMapPin, LuPhone } from "react-icons/lu";
+import Image from "next/image";
+
 import {
   FaFacebookF,
   FaInstagram,
@@ -51,10 +53,14 @@ export default function Footer({
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.3fr] lg:gap-8">
           {/* Brand */}
           <div data-reveal="up" style={revealDelay(0, 90, 4)}>
-            <img
+            <Image
               src={logo.src}
               alt={logo.alt}
+              width={256}
+              height={256}
               className="h-16 w-auto sm:h-16"
+              quality={100}
+              priority
             />
             <p className="mt-4 text-base leading-relaxed text-white/90">
               {description}
@@ -138,7 +144,7 @@ export default function Footer({
                           <span key={line} className="block">
                             {line}
                           </span>
-                        )
+                        ),
                       )}
                     </div>
                   </li>
@@ -152,18 +158,18 @@ export default function Footer({
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-center gap-2 px-5 py-5 text-sm text-white/90 sm:px-8 lg:px-12">
-          <p className="text-center">{copyright}  {poweredBy.prefix}{" "} <a
+          <p className="text-center">
+            {copyright} {poweredBy.prefix}{" "}
+            <a
               href={poweredBy.href}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-orange-400 transition hover:text-orange-300"
             >
               {poweredBy.label}
-            </a></p>
-          <p className="text-center">
-           
-            
+            </a>
           </p>
+          <p className="text-center"></p>
         </div>
       </div>
     </footer>

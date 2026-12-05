@@ -5,6 +5,8 @@ import { LuArrowRight } from "react-icons/lu";
 import { site, type SectionProps, type WanderlyBannerData } from "@/data";
 import SectionBadge from "../common/SectionBadge";
 import swipe from "../common/ButtonSwipe.module.css";
+import Image from "next/image";
+
 
 export default function Banner({
   data = site.banner,
@@ -75,10 +77,15 @@ export default function Banner({
             >
               {/* Background Image */}
               <div className="absolute inset-0 -z-20">
-                <img
+                <Image
                   src={slide.bgImage.src}
                   alt={slide.bgImage.alt}
+                  width={1920}
+                  height={1080}
+                  sizes="100vw"
+                  priority={index === 0}
                   fetchPriority={index === 0 ? "high" : "auto"}
+                  quality={90}
                   className="h-full w-full object-cover object-[65%_center] sm:object-center"
                 />
               </div>
@@ -96,7 +103,9 @@ export default function Banner({
 
                 <h1 className="mt-3 whitespace-pre-line text-4xl font-extrabold leading-[1.08] tracking-tight text-white drop-shadow-sm sm:text-5xl lg:text-6xl">
                   {slide.titlePrefix}
-                  <span className="text-orange-500">{slide.titleHighlight}</span>
+                  <span className="text-orange-500">
+                    {slide.titleHighlight}
+                  </span>
                   {slide.titleSuffix}
                 </h1>
 

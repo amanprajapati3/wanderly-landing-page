@@ -8,6 +8,7 @@ import SectionBadge from "../common/SectionBadge";
 import { iconMap } from "../common/IconMap";
 import { revealDelay } from "../common/reveal";
 import swipe from "../common/ButtonSwipe.module.css";
+import Image from "next/image";
 
 const TOTAL_STARS = 5;
 const SWIPE_THRESHOLD = 50; // Minimum px distance to trigger slide change
@@ -56,10 +57,8 @@ export default function Testimonial({
   const maxIndex = Math.max(0, total - visibleCount);
   const safeActive = Math.min(activeIndex, maxIndex);
 
-  const showPrevious = () =>
-    setActiveIndex(Math.max(0, safeActive - 1));
-  const showNext = () =>
-    setActiveIndex(Math.min(maxIndex, safeActive + 1));
+  const showPrevious = () => setActiveIndex(Math.max(0, safeActive - 1));
+  const showNext = () => setActiveIndex(Math.min(maxIndex, safeActive + 1));
   const goTo = (index: number) => setActiveIndex(Math.min(index, maxIndex));
 
   // Touch Handlers
@@ -106,7 +105,10 @@ export default function Testimonial({
   const QuoteIcon = quoteIcon ? iconMap[quoteIcon] : undefined;
 
   return (
-    <section id="testimonials" className={`bg-white pb-10 md:pb-14 ${className}`}>
+    <section
+      id="testimonials"
+      className={`bg-white pb-10 md:pb-14 ${className}`}
+    >
       <div
         className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
       >
@@ -182,10 +184,13 @@ export default function Testimonial({
 
                   <div className="flex items-center gap-4 pr-11">
                     {t.photo ? (
-                      <img
+                      <Image
                         src={t.photo}
                         alt={t.name}
-                        loading="lazy"
+                        width={128}
+                        height={128}
+                        sizes="64px"
+                        quality={90}
                         draggable={false}
                         className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-transparent ring-offset-2 transition-all duration-300 group-hover:scale-105 group-hover:ring-orange-500"
                       />

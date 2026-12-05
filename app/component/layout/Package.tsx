@@ -1,10 +1,10 @@
-
 import { LuArrowRight, LuCalendarDays, LuMapPin } from "react-icons/lu";
 import { FaStar } from "react-icons/fa6";
 import { site, type SectionProps, type WanderlyPackagesData } from "@/data";
 import SectionBadge from "../common/SectionBadge";
 import { revealDelay } from "../common/reveal";
 import swipe from "../common/ButtonSwipe.module.css";
+import Image from "next/image";
 
 export default function Packages({
   data = site.packages,
@@ -14,8 +14,10 @@ export default function Packages({
   const { badge, title, description, ctaLabel, ctaHref, packages } = data;
 
   return (
-    <section id="packages" className={`bg-white py-10 md:py-14 ${className}`}>
-      <div className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}>
+    <section id="packages" className={`bg-white pb-8 md:pb-12 ${className}`}>
+      <div
+        className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
+      >
         <div data-reveal="up" className="text-center">
           <SectionBadge label={badge} className="justify-center" />
           <h2 className="mt-2 text-2xl font-extrabold text-[#0B1F4B] sm:text-3xl">
@@ -35,10 +37,13 @@ export default function Packages({
               className="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_5px_25px_rgba(11,31,75,0.06)] transition-all duration-500 hover:-translate-y-2 hover:border-orange-200 hover:shadow-[0_20px_45px_rgba(11,31,75,0.14)]"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden">
-                <img
+                <Image
                   src={p.image.src}
                   alt={p.image.alt}
-                  loading="lazy"
+                  width={1200}
+                  height={750}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  quality={90}
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                 />
 

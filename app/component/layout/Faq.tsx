@@ -5,6 +5,7 @@ import { LuPlus } from "react-icons/lu";
 import { site, type SectionProps, type WanderlyFaqData } from "@/data";
 import SectionBadge from "../common/SectionBadge";
 import { revealDelay } from "../common/reveal";
+import Image from "next/image";
 
 export default function Faq({
   data = site.faq,
@@ -21,8 +22,14 @@ export default function Faq({
       <div
         className={`mx-auto grid w-full max-w-[1300px] grid-cols-1 gap-8 px-5 sm:px-8 md:grid-cols-2 lg:gap-12 lg:px-12 ${contentClassName}`}
       >
-        <div data-reveal="left" className="flex flex-col text-center lg:text-left">
-          <SectionBadge label={badge} className="justify-center lg:justify-start" />
+        <div
+          data-reveal="left"
+          className="flex flex-col text-center lg:text-left"
+        >
+          <SectionBadge
+            label={badge}
+            className="justify-center lg:justify-start"
+          />
           <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F4B] sm:text-4xl">
             {title}
           </h2>
@@ -30,11 +37,14 @@ export default function Faq({
             {description}
           </p>
           <div className="relative mt-6 min-h-[220px] flex-1 overflow-hidden rounded-2xl">
-            <img
+            <Image
               src={image.src}
               alt={image.alt}
-              loading="lazy"
-              className="absolute inset-0 h-full w-full "
+              width={1200}
+              height={800}
+              sizes="(max-width: 640px) 100vw, 50vw"
+              quality={90}
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
         </div>

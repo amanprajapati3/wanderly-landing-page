@@ -1,20 +1,14 @@
 import { LuArrowRight, LuPlane } from "react-icons/lu";
 import { site, type SectionProps, type WanderlyAboutData } from "@/data";
 import { iconMap } from "../common/IconMap";
+import Image from "next/image";
 
 export default function About({
   data = site.about,
   className = "",
   contentClassName = "",
 }: SectionProps<WanderlyAboutData>) {
-  const {
-    badge,
-    title,
-    description,
-    features,
-    mainImage,
-    smallImage,
-  } = data;
+  const { badge, title, description, features, mainImage, smallImage } = data;
 
   return (
     <section id="about" className={`bg-white py-8 md:py-12 ${className}`}>
@@ -28,18 +22,26 @@ export default function About({
         >
           {/* Main photo */}
           <div className="group absolute left-0 top-6 w-[68%] -rotate-[6deg] rounded-2xl bg-white p-1.5 shadow-[0_12px_35px_rgba(11,31,75,0.18)] transition duration-500 hover:z-10 hover:-translate-y-1 hover:rotate-0 hover:scale-105 hover:shadow-[0_18px_45px_rgba(11,31,75,0.28)]">
-            <img
+            <Image
               src={mainImage.src}
               alt={mainImage.alt}
+              width={800}
+              height={600}
+              sizes="(max-width: 768px) 68vw, 40vw"
               className="aspect-[4/3] w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-110"
+              quality={90}
             />
           </div>
 
           {/* Small overlapping photo */}
           <div className="group absolute bottom-2 right-2 w-[56%] rotate-[5deg] rounded-2xl bg-white p-1.5 shadow-[0_12px_35px_rgba(11,31,75,0.22)] transition duration-500 hover:z-10 hover:-translate-y-1 hover:rotate-0 hover:scale-105 hover:shadow-[0_18px_45px_rgba(11,31,75,0.28)] sm:right-0">
-            <img
+            <Image
               src={smallImage.src}
               alt={smallImage.alt}
+              width={800}
+              height={600}
+              sizes="(max-width: 768px) 56vw, 35vw"
+              quality={90}
               className="aspect-[4/3] w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-110"
             />
           </div>

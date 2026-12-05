@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "./component/section/header/Header";
 import Footer from "./component/section/footer/Footer";
-import SmoothScroll from "./component/SmoothScroll";
+import SmoothScroll from "./component/common/SmoothScroll";
 import ScrollReveal from "./component/common/ScrollReveal";
 
 

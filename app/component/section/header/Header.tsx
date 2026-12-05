@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { LuArrowRight, LuMenu, LuX } from "react-icons/lu";
 import { useLenis } from "lenis/react";
 import { site, type SectionProps, type WanderlyHeaderData } from "@/data";
@@ -77,9 +78,12 @@ export default function Navbar({
               scrollTo(navItems[0]?.href ?? "#home");
             }}
           >
-            <img
+            <Image
               src={logo.src}
               alt={logo.alt}
+              width={180}
+              height={80}
+              priority
               className="h-12 w-auto sm:h-14 md:h-16 xl:h-20"
             />
           </a>

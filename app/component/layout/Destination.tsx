@@ -5,6 +5,7 @@ import { site, type SectionProps, type WanderlyDestinationsData } from "@/data";
 import { iconMap } from "../common/IconMap";
 import SectionBadge from "../common/SectionBadge";
 import { revealDelay } from "../common/reveal";
+import Image from "next/image";
 
 export default function Destinations({
   data = site.destinations,
@@ -39,7 +40,7 @@ export default function Destinations({
     if (startX !== null && endX !== undefined && Math.abs(startX - endX) > 40) {
       setActiveSlide(
         (current) =>
-          (current + (startX > endX ? 1 : slides.length - 1)) % slides.length
+          (current + (startX > endX ? 1 : slides.length - 1)) % slides.length,
       );
     }
 
@@ -48,7 +49,8 @@ export default function Destinations({
 
   useEffect(() => {
     const updateCardsPerSlide = () => {
-      const count = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 640 ? 2 : 1;
+      const count =
+        window.innerWidth >= 1024 ? 3 : window.innerWidth >= 640 ? 2 : 1;
       setCardsPerSlide(count);
     };
 
@@ -74,7 +76,10 @@ export default function Destinations({
   }, [isPaused, slides.length]);
 
   return (
-    <section id="destinations" className={`bg-white pb-8 md:pb-12 ${className}`}>
+    <section
+      id="destinations"
+      className={`bg-white pb-8 md:pb-12 ${className}`}
+    >
       <div
         className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
       >
@@ -125,16 +130,24 @@ export default function Destinations({
                       style={revealDelay(index)}
                       className="group relative aspect-[8/9] overflow-hidden rounded-2xl shadow-md transition duration-500 ease-out hover:z-10 hover:-translate-y-2 hover:rotate-[-1deg] hover:scale-[1.03] hover:shadow-[0_24px_50px_rgba(11,31,75,0.28)]"
                     >
-                      <img
+                      <Image
                         src={destination.image.src}
                         alt={destination.image.alt}
-                        loading="lazy"
+                        width={800}
+                        height={900}
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        quality={90}
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                       />
                       <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/85 transition-colors duration-500 group-hover:from-[#0B1F4B]/35 group-hover:to-[#0B1F4B]/90" />
 
                       <div className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-sm font-bold text-[#0B1F4B] shadow-md backdrop-blur-sm">
-                        {Icon && <Icon aria-hidden="true" className="text-orange-500" />}
+                        {Icon && (
+                          <Icon
+                            aria-hidden="true"
+                            className="text-orange-500"
+                          />
+                        )}
                         {destination.name}
                       </div>
 
@@ -155,7 +168,10 @@ export default function Destinations({
         </div>
 
         {slides.length > 1 && (
-          <div className="mt-6 flex justify-center gap-2.5" aria-label="Destination slides">
+          <div
+            className="mt-6 flex justify-center gap-2.5"
+            aria-label="Destination slides"
+          >
             {slides.map((slide, index) => (
               <button
                 key={slide[0]?.id ?? index}
