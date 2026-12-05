@@ -1,0 +1,66 @@
+/*
+   Scroll reveal
+   Pure transform/opacity animations toggled by ScrollReveal.tsx. Elements keep
+   their natural layout position at all times, so nothing shifts or breaks when
+   the animation runs (on any screen size).
+ */
+[data-reveal] {
+  --reveal-x: 0px;
+  --reveal-y: 44px;
+  --reveal-delay: 0ms;
+  opacity: 0;
+}
+
+[data-reveal="left"] {
+  --reveal-x: -52px;
+  --reveal-y: 0px;
+}
+
+[data-reveal="right"] {
+  --reveal-x: 52px;
+  --reveal-y: 0px;
+}
+
+[data-reveal="down"] {
+  --reveal-x: 0px;
+  --reveal-y: -44px;
+}
+
+[data-reveal][data-revealed] {
+  opacity: 1;
+  animation-name: reveal-in;
+  animation-duration: 700ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: backwards;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translate3d(var(--reveal-x, 0px), var(--reveal-y, 44px), 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-reveal][data-revealed] {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Keep content visible if JavaScript never runs. */
+@media (scripting: none) {
+  [data-reveal],
+  [data-reveal][data-revealed] {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}

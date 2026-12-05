@@ -1,0 +1,26 @@
+.btnSwipe {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.4s ease;
+}
+
+.btnSwipe::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: translateX(-100%);
+  background-color: var(--btn-swipe-bg, #0b1f4b);
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btnSwipe:not(:disabled):hover::before,
+.btnSwipe:not(:disabled):focus-visible::before {
+  transform: translateX(0);
+}
+
+.btnSwipe:not(:disabled):hover,
+.btnSwipe:not(:disabled):focus-visible {
+  color: var(--btn-swipe-text, #fb923c);
+}

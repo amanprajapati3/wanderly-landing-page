@@ -1,0 +1,576 @@
+{
+  "WanderlyTravel": {
+    "templateComponents": ["template-1"],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "WanderlyBrand1": {
+            "name": "Wanderly",
+            "tagline": "Explore More",
+            "logo": {
+              "src": "/brand-logo.webp",
+              "alt": "Wanderly Explore More"
+            },
+            "logoWhite": {
+              "src": "/brand-logo.webp",
+              "alt": "Wanderly Explore More"
+            },
+            "siteTitle": "Wanderly | Explore More",
+            "siteDescription": "Discover breathtaking destinations, plan your perfect trip and experience the world like never before."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "WanderlyHeader1": {
+            "logo": {
+              "src": "/brand-logo.webp",
+              "alt": "Wanderly Explore More"
+            },
+            "navItems": [
+              { "id": "1", "label": "Home", "href": "#home" },
+              { "id": "2", "label": "About", "href": "#about" },
+              { "id": "3", "label": "Destinations", "href": "#destinations" },
+              { "id": "4", "label": "Packages", "href": "#packages" },
+              { "id": "5", "label": "Testimonials", "href": "#testimonials" },
+              { "id": "6", "label": "FAQ", "href": "#faq" },
+              { "id": "7", "label": "Contact", "href": "#contact" }
+            ],
+            "ctaLabel": "Book a Trip",
+            "ctaHref": "#contact"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "WanderlyBanner1": {
+            "slides": [
+              {
+                "eyebrow": "Welcome to Wanderly",
+                "titlePrefix": "Explore the World\n",
+                "titleHighlight": "Create Memories",
+                "titleSuffix": "",
+                "description": "Discover breathtaking destinations and plan your perfect trip with ease. Explore new places, experience different cultures and create memories that last a lifetime.",
+                "bgImage": {
+                  "src": "/banner-slide-1.webp",
+                  "alt": "Scenic travel destination"
+                }
+              },
+              {
+                "eyebrow": "Find Your Escape",
+                "titlePrefix": "Find Your Next\n",
+                "titleHighlight": "Great Escape",
+                "titleSuffix": "",
+                "description": "From peaceful island stays to vibrant city adventures, discover destinations that inspire you. Let us make your next getaway truly unforgettable.",
+                "bgImage": {
+                  "src": "/banner-slide-2.webp",
+                  "alt": "Mountain scenery waiting to be explored"
+                }
+              },
+              {
+                "eyebrow": "Travel With Confidence",
+                "titlePrefix": "Make Every Trip\n",
+                "titleHighlight": "Unforgettable",
+                "titleSuffix": "",
+                "description": "Enjoy thoughtfully planned journeys, explore incredible places and bring home stories worth sharing. Travel with confidence and make every moment count.",
+                "bgImage": {
+                  "src": "/banner-slide-3.webp",
+                  "alt": "Beautiful destination for an unforgettable trip"
+                }
+              }
+            ],
+            "packagesButtonLabel": "Explore Our Packages",
+            "packagesButtonHref": "#packages",
+            "contactButtonLabel": "Contact Us",
+            "contactButtonHref": "#contact"
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "WanderlyStats1": {
+            "stats": [
+              {
+                "id": "1",
+                "icon": "LuGlobe",
+                "value": "100+",
+                "label": "Destinations"
+              },
+              {
+                "id": "2",
+                "icon": "LuBriefcase",
+                "value": "50K+",
+                "label": "Happy Travelers"
+              },
+              {
+                "id": "3",
+                "icon": "LuShieldCheck",
+                "value": "100%",
+                "label": "Secure Booking"
+              },
+              {
+                "id": "4",
+                "icon": "LuHeadset",
+                "value": "24/7",
+                "label": "Travel Support"
+              }
+            ]
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "WanderlyAbout1": {
+            "badge": "About Wanderly",
+            "title": "Your Trusted Travel Partner for Unforgettable Journeys",
+            "description": "At Wanderly, we believe travel is more than just a trip — it's a way to explore, learn, and live better. With handpicked destinations and personalized experiences, we make your dream journey effortless.",
+            "features": [
+              {
+                "id": "1",
+                "icon": "LuGlobe",
+                "title": "Handpicked destinations"
+              },
+              {
+                "id": "2",
+                "icon": "LuBriefcase",
+                "title": "Personalized itineraries"
+              },
+              {
+                "id": "3",
+                "icon": "LuShieldCheck",
+                "title": "Trusted travel experts"
+              },
+              {
+                "id": "4",
+                "icon": "LuHeadset",
+                "title": "Support every step"
+              }
+            ],
+            "mainImage": {
+              "src": "/about-main.webp",
+              "alt": "Eiffel Tower in Paris"
+            },
+            "smallImage": {
+              "src": "/about-secondary.webp",
+              "alt": "Overwater bungalows on a turquoise lagoon"
+            }
+          }
+        }
+      },
+      "Destinations": {
+        "variants": {
+          "WanderlyDestinations1": {
+            "badge": "Top Destinations",
+            "title": "Discover Dream Destinations",
+            "description": "Explore remarkable places, from peaceful island escapes to vibrant cultural capitals. Find the destination that inspires your next adventure.",
+            "linkLabel": "Explore All Destinations",
+            "linkHref": "#destinations",
+            "destinations": [
+              {
+                "id": "1",
+                "name": "Santorini",
+                "icon": "LuMapPin",
+                "title": "Aegean Sunset Escape",
+                "description": "Explore whitewashed villages, blue-domed churches, and winding cliffside lanes. Spend your days beside the Aegean and finish with unforgettable sunset views over the caldera.",
+                "image": {
+                  "src": "/destination-santorini.webp",
+                  "alt": "White and blue domed buildings in Santorini"
+                }
+              },
+              {
+                "id": "2",
+                "name": "Bali",
+                "icon": "LuMapPin",
+                "title": "Tropical Island Retreat",
+                "description": "Discover tropical beaches, emerald rice terraces, and peaceful temples across the island. Enjoy relaxed days outdoors, local flavors, and warm Balinese hospitality along the way.",
+                "image": {
+                  "src": "/destination-bali.webp",
+                  "alt": "Pagoda-style temple by a lake in Bali"
+                }
+              },
+              {
+                "id": "3",
+                "name": "Dubai",
+                "icon": "LuMapPin",
+                "title": "Desert Meets Skyline",
+                "description": "Take in Dubai's striking skyline, explore the desert beyond the city, and experience its lively souks. From iconic landmarks to thrilling outings, every day brings something new.",
+                "image": {
+                  "src": "/destination-dubai.webp",
+                  "alt": "Dubai skyline with Burj Khalifa at sunset"
+                }
+              },
+              {
+                "id": "4",
+                "name": "Switzerland",
+                "icon": "LuMapPin",
+                "title": "Alpine Wonderland",
+                "description": "Travel through snow-capped peaks, turquoise alpine lakes, and storybook mountain villages. Scenic rail journeys, fresh-air trails, and welcoming local towns make every stop memorable.",
+                "image": {
+                  "src": "/destination-switzerland.webp",
+                  "alt": "Snow-capped Swiss mountains above a lake"
+                }
+              },
+              {
+                "id": "5",
+                "name": "Japan",
+                "icon": "LuMapPin",
+                "title": "Tradition & Tomorrow",
+                "description": "Balance quiet temple gardens with the energy of modern neighborhoods and colorful markets. Taste regional favorites, ride the fast trains, and discover a new side of Japan each day.",
+                "image": {
+                  "src": "/destination-japan.webp",
+                  "alt": "Pagoda surrounded by cherry blossoms in Japan"
+                }
+              },
+              {
+                "id": "6",
+                "name": "Paris",
+                "icon": "LuMapPin",
+                "title": "The City of Light",
+                "description": "Spend your days among grand boulevards, riverside walks, and lively neighborhood cafes. Explore celebrated museums and landmarks, then slow down for an evening in the City of Light.",
+                "image": {
+                  "src": "/destination-paris.webp",
+                  "alt": "Eiffel Tower in Paris"
+                }
+              },
+              {
+                "id": "7",
+                "name": "Sydney",
+                "icon": "LuMapPin",
+                "title": "Harbour City Escape",
+                "description": "Enjoy harbor views, golden beaches, and the lively waterfront around the Opera House. Explore coastal walks, local food markets, and sunny neighborhoods across Australia's most famous city.",
+                "image": {
+                  "src": "/destination-santorini.webp",
+                  "alt": "Sydney Opera House and Harbour Bridge at sunset"
+                }
+              },
+              {
+                "id": "8",
+                "name": "Maldives",
+                "icon": "LuMapPin",
+                "title": "Oceanfront Hideaway",
+                "description": "Escape to clear turquoise lagoons, palm-fringed islands, and quiet stretches of white sand. Spend your time snorkeling colorful reefs, relaxing by the water, and watching the sunset.",
+                "image": {
+                  "src": "/destination-bali.webp",
+                  "alt": "Overwater villas surrounded by a turquoise lagoon in the Maldives"
+                }
+              },
+              {
+                "id": "9",
+                "name": "Vietnam",
+                "icon": "LuMapPin",
+                "title": "Limestone Bay Adventure",
+                "description": "Cruise between dramatic limestone cliffs, riverside villages, and lush green landscapes. Try fragrant street food, visit historic towns, and take in the country's warm, welcoming culture.",
+                "image": {
+                  "src": "/destination-japan.webp",
+                  "alt": "Traveler exploring a calm river surrounded by limestone mountains in Vietnam"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Packages": {
+        "variants": {
+          "WanderlyPackages1": {
+            "badge": "Our Packages",
+            "title": "Popular Travel Packages",
+            "description": "Choose from thoughtfully planned getaways designed to make every trip easy and memorable. Find the right destination, duration, and experience for you.",
+            "linkLabel": "View All Packages",
+            "linkHref": "#packages",
+            "ctaLabel": "Book a Trip",
+            "ctaHref": "#contact",
+            "packages": [
+              {
+                "id": "1",
+                "title": "Bali Getaway",
+                "location": "Bali, Indonesia",
+                "duration": "5 Days",
+                "rating": "4.8",
+                "description": "Relax on tropical shores, explore lush rice terraces, and visit serene island temples. This getaway balances easygoing beach time with local culture and memorable Balinese flavors.",
+                "image": {
+                  "src": "/about-secondary.webp",
+                  "alt": "Overwater bungalows in Bali"
+                }
+              },
+              {
+                "id": "2",
+                "title": "Paris Escape",
+                "location": "Paris, France",
+                "duration": "6 Days",
+                "rating": "4.9",
+                "description": "See iconic landmarks, wander along the Seine, and discover charming neighborhood cafés. Enjoy a well-paced city escape with time for art, food, and classic Parisian sights.",
+                "image": {
+                  "src": "/destination-paris.webp",
+                  "alt": "Eiffel Tower in Paris"
+                }
+              },
+              {
+                "id": "3",
+                "title": "Swiss Adventure",
+                "location": "Switzerland",
+                "duration": "7 Days",
+                "rating": "4.9",
+                "description": "Take in dramatic alpine views, clear mountain lakes, and picturesque village trails. A week of fresh air and scenic adventures makes this a perfect escape for nature lovers.",
+                "image": {
+                  "src": "/destination-switzerland.webp",
+                  "alt": "Swiss mountains reflected in a lake"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "WanderlyTestimonial1": {
+            "badge": "Testimonials",
+            "title": "What Our Travelers Say",
+            "description": "Our travelers make every journey worthwhile, and their stories say it best. Read about the memorable experiences they had with Wanderly.",
+            "quoteIcon": "FaQuoteRight",
+            "testimonials": [
+              {
+                "id": "1",
+                "quote": "Wanderly made our honeymoon absolutely magical from start to finish. Every hotel, transfer and little surprise was perfectly planned, so we could simply relax and enjoy every moment together.",
+                "name": "Priya Sharma",
+                "role": "New Delhi",
+                "rating": 5,
+                "photo": "/testimonial-3.webp"
+              },
+              {
+                "id": "2",
+                "quote": "The best travel experience we have ever had. The team handled every detail with care, the destinations were stunning, and their service stayed warm and responsive throughout the whole trip.",
+                "name": "Rohan Mehta",
+                "role": "Mumbai",
+                "rating": 5,
+                "photo": "/testimonial-1.webp"
+              },
+              {
+                "id": "3",
+                "quote": "Booking was super easy and the support team was wonderful at every step. They answered all our questions quickly and made sure our itinerary fit exactly what we were looking for.",
+                "name": "Sneha Kapoor",
+                "role": "Bangalore",
+                "rating": 5,
+                "photo": "/testimonial-4.webp"
+              },
+              {
+                "id": "4",
+                "quote": "From the first call to the final day, everything felt effortless and thoughtfully arranged. The guides were friendly, the stays were beautiful, and we came home with memories we will treasure for years.",
+                "name": "Arjun Nair",
+                "role": "Kochi",
+                "rating": 5,
+                "photo": "/testimonial-2.webp"
+              },
+              {
+                "id": "5",
+                "quote": "This was our first trip with Wanderly and it exceeded every expectation. The planning was smooth, the recommendations were spot on, and we always felt looked after wherever we went.",
+                "name": "Ananya Iyer",
+                "role": "Chennai",
+                "rating": 5,
+                "photo": "/testimonial-5.webp"
+              }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "WanderlyFaq1": {
+            "badge": "FAQ",
+            "title": "Frequently Asked Questions",
+            "description": "Everything you need to know before you travel with us. Browse the most common questions below, and if you still need help our friendly support team is always happy to assist you.",
+            "image": {
+              "src": "/destination-japan.webp",
+              "alt": "Travelers planning their next trip with Wanderly"
+            },
+            "faqs": [
+              {
+                "id": "1",
+                "question": "Can I cancel my booking?",
+                "answer": "Yes. You can cancel your booking before the travel date. Refund terms depend on the package and how close the cancellation is to departure."
+              },
+              {
+                "id": "2",
+                "question": "Do you offer travel insurance?",
+                "answer": "Yes, we offer travel insurance that you can add to any package during booking for added peace of mind."
+              },
+              {
+                "id": "3",
+                "question": "What payment methods do you accept?",
+                "answer": "We accept major credit and debit cards, net banking, UPI and other secure online payment methods."
+              },
+              {
+                "id": "4",
+                "question": "Are flights and accommodation included in the packages?",
+                "answer": "Most of our packages include accommodation and internal transfers, while flights can be added as an optional extra. Every package page clearly lists exactly what is included before you book."
+              },
+              {
+                "id": "5",
+                "question": "Can I customize my itinerary?",
+                "answer": "Absolutely. Tell us your preferred dates, destinations and budget, and our travel experts will tailor an itinerary that matches your interests and pace."
+              },
+              {
+                "id": "6",
+                "question": "Do you provide visa assistance?",
+                "answer": "Yes, we guide you through the visa process with document checklists and application support for destinations that require a visa."
+              },
+              {
+                "id": "7",
+                "question": "What is the best time to book my trip?",
+                "answer": "Booking two to three months in advance usually gives you the best prices and availability, especially during peak travel seasons."
+              },
+              {
+                "id": "8",
+                "question": "Is there a group discount available?",
+                "answer": "Yes, we offer special pricing for groups and families travelling together. Contact our team with your group size for a personalized quote."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "WanderlyContact1": {
+            "bgImage": "/destination-dubai.webp",
+            "badge": "Contact Us",
+            "title": "Get in Touch",
+            "description": "Have questions? We're here to help! Reach out to us anytime.",
+            "planeImage": {
+              "src": "/destination-switzerland.webp",
+              "alt": "Airplane flying through the clouds"
+            },
+            "contacts": [
+              {
+                "id": "1",
+                "label": "Phone",
+                "icon": "LuPhone",
+                "lines": ["+1 0000 0000"],
+                "href": "tel:+1000000000"
+              },
+              {
+                "id": "2",
+                "label": "Email",
+                "icon": "LuMail",
+                "lines": ["abc@gmail.com"],
+                "href": "mailto:abc@gmail.com"
+              },
+              {
+                "id": "3",
+                "label": "Address",
+                "icon": "LuMapPin",
+                "lines": ["123 Travel Street, New York, USA"]
+              }
+            ],
+            "placeholders": {
+              "name": "Your Name",
+              "email": "Your Email",
+              "phone": "Your Phone",
+              "destination": "Select Destination",
+              "description": "Tell us about your trip"
+            },
+            "destinations": [
+              "Bali, Indonesia",
+              "Paris, France",
+              "Switzerland",
+              "Dubai, UAE",
+              "Tokyo, Japan"
+            ],
+            "buttonLabel": "Send Message"
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "WanderlyFooter1": {
+            "logo": {
+              "src": "/footer-logo.webp",
+              "alt": "Wanderly Explore More"
+            },
+            "tagline": "Travel. Explore. Repeat.",
+            "description": "Wanderly helps you discover unforgettable destinations with thoughtfully planned trips, expert guidance and friendly support at every step of your journey.",
+            "socials": [
+              {
+                "id": "1",
+                "label": "Facebook",
+                "icon": "FaFacebookF",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "id": "2",
+                "label": "Instagram",
+                "icon": "FaInstagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "id": "3",
+                "label": "YouTube",
+                "icon": "FaYoutube",
+                "href": "https://www.youtube.com/"
+              },
+              {
+                "id": "4",
+                "label": "LinkedIn",
+                "icon": "FaLinkedinIn",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "id": "5",
+                "label": "X",
+                "icon": "FaXTwitter",
+                "href": "https://www.x.com/"
+              }
+            ],
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              { "id": "1", "label": "Home", "href": "#home" },
+              { "id": "2", "label": "About", "href": "#about" },
+              { "id": "3", "label": "Destinations", "href": "#destinations" },
+              { "id": "4", "label": "Packages", "href": "#packages" },
+              { "id": "5", "label": "Contact", "href": "#contact" }
+            ],
+            "servicesTitle": "Our Destinations",
+            "services": [
+              {
+                "id": "1",
+                "label": "Bali, Indonesia",
+                "href": "#destinations"
+              },
+              { "id": "2", "label": "Paris, France", "href": "#destinations" },
+              { "id": "3", "label": "Switzerland", "href": "#destinations" },
+              { "id": "4", "label": "Dubai, UAE", "href": "#destinations" },
+              { "id": "5", "label": "Tokyo, Japan", "href": "#destinations" }
+            ],
+            "contactTitle": "Contact Us",
+            "contacts": [
+              {
+                "id": "1",
+                "label": "Phone",
+                "icon": "LuPhone",
+                "lines": ["+1 0000 0000"],
+                "href": "tel:+919876543210"
+              },
+              {
+                "id": "2",
+                "label": "Email",
+                "icon": "LuMail",
+                "lines": ["abc@gmail.com"],
+                "href": "mailto:abc@gmail.com"
+              },
+              {
+                "id": "3",
+                "label": "Address",
+                "icon": "LuMapPin",
+                "lines": ["123 Travel Street,", "New Delhi, India"]
+              }
+            ],
+            "copyright": "© 2026 Wanderly. All rights reserved.",
+            "poweredBy": {
+              "prefix": "Powered by",
+              "label": "Lestow",
+              "href": "https://www.lestow.com"
+            }
+          }
+        }
+      }
+    }
+  }
+}
