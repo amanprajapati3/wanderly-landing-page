@@ -26,11 +26,55 @@ export default function Navbar({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const scrollTo = (href: string) => {
+  const scrollTo = (href: string, updateUrl = true) => {
     if (!href.startsWith("#")) return;
+
+    const normalizedHash = href === "#" ? "#home" : href;
+
+    if (updateUrl && typeof window !== "undefined") {
+      if (window.location.hash !== normalizedHash) {
+        window.history.pushState(null, "", normalizedHash);
+      }
+    }
+
     const target = href === "#" ? 0 : href;
-    lenis?.scrollTo(target, { offset: -96, duration: 1.2 });
+    if (lenis) {
+      lenis.scrollTo(target, { offset: -96, duration: 1.2 });
+    } else if (typeof target === "number") {
+      window.scrollTo({ top: target, behavior: "smooth" });
+    } else {
+      const el = document.querySelector(target);
+      if (el) {
+        const top = el.getBoundingClientRect().top + window.scrollY - 96;
+        window.scrollTo({ top, behavior: "smooth" });
+      }
+    }
   };
+
+  // Scroll to hash on initial load and respond to browser Back/Forward
+  useEffect(() => {
+    const syncFromHash = () => {
+      const currentHash = window.location.hash;
+      if (!currentHash) return;
+
+      const matchedItem = navItems.find(
+        (item) => item.href.toLowerCase() === currentHash.toLowerCase()
+      );
+      if (matchedItem) {
+        setActive(matchedItem.id);
+      }
+
+      const targetEl = document.querySelector(currentHash);
+      if (targetEl) {
+        scrollTo(currentHash, false);
+      }
+    };
+
+    syncFromHash();
+    window.addEventListener("popstate", syncFromHash);
+    return () => window.removeEventListener("popstate", syncFromHash);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [navItems, lenis]);
 
   // Scroll-spy: highlight the nav item whose section is in view
   useEffect(() => {
@@ -68,14 +112,16 @@ export default function Navbar({
           scrolled ? "max-w-full rounded-none" : "max-w-[1300px] rounded-[2rem]"
         } ${contentClassName}`}
       >
-        <div className="flex lg:py-10 py-2 items-center justify-between gap-4 px-4 sm:px-6 lg:h-16 lg:px-8">
+        <div className="flex items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:h-16 lg:px-8 lg:py-10">
           {/* Logo */}
           <a
-            href={navItems[0]?.href ?? "#"}
+            href={navItems[0]?.href ?? "#home"}
             className="shrink-0"
             onClick={(e) => {
               e.preventDefault();
-              scrollTo(navItems[0]?.href ?? "#home");
+              const homeHref = navItems[0]?.href ?? "#home";
+              setActive(navItems[0]?.id);
+              scrollTo(homeHref);
             }}
           >
             <Image
@@ -103,7 +149,7 @@ export default function Navbar({
                     }
                     setActive(item.id);
                   }}
-                  className={`relative py-1 text-sm xl:text-lg font-semibold transition-colors hover:text-orange-500 ${
+                  className={`relative py-1 text-sm font-semibold transition-colors hover:text-orange-500 xl:text-lg ${
                     isActive ? "text-[#0B1F4B]" : "text-[#0B1F4B]/90"
                   }`}
                 >
@@ -126,7 +172,7 @@ export default function Navbar({
                   scrollTo(ctaHref);
                 }
               }}
-              className={`${swipe.btnSwipe} hidden items-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition xl:text-lg sm:inline-flex`}
+              className={`${swipe.btnSwipe} hidden items-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition sm:inline-flex xl:text-lg`}
             >
               {ctaLabel}
               <LuArrowRight className="text-base" />

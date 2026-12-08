@@ -94,7 +94,7 @@ export default function Destinations({
         </div>
 
         <div
-          className="mt-8 touch-pan-y overflow-hidden"
+          className="mt-8 touch-pan-y overflow-x-clip "
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
           onTouchStart={handleTouchStart}

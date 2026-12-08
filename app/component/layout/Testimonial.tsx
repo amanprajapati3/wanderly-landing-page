@@ -147,7 +147,7 @@ export default function Testimonial({
 
         {/* Added touch-pan-y and touch event listeners */}
         <div
-          className="mt-9 touch-pan-y overflow-hidden select-none"
+          className="mt-9 touch-pan-y overflow-x-clip select-none"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
