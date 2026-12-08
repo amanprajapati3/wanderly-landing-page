@@ -298,32 +298,32 @@
               {
                 "id": "1",
                 "quote": "Wanderly made our honeymoon absolutely magical from start to finish. Every hotel, transfer and little surprise was perfectly planned, so we could simply relax and enjoy every moment together.",
-                "name": "Priya Sharma",
-                "role": "New Delhi",
+                "name": "Natasha Rominoff",
+                "role": "New York",
                 "rating": 5,
                 "photo": "/testimonial-3.webp"
               },
               {
                 "id": "2",
                 "quote": "The best travel experience we have ever had. The team handled every detail with care, the destinations were stunning, and their service stayed warm and responsive throughout the whole trip.",
-                "name": "Rohan Mehta",
-                "role": "Mumbai",
+                "name": "Jonas Nikolas",
+                "role": "Washington DC",
                 "rating": 5,
                 "photo": "/testimonial-1.webp"
               },
               {
                 "id": "3",
                 "quote": "Booking was super easy and the support team was wonderful at every step. They answered all our questions quickly and made sure our itinerary fit exactly what we were looking for.",
-                "name": "Sneha Kapoor",
-                "role": "Bangalore",
+                "name": "Nancy",
+                "role": "Australia",
                 "rating": 5,
                 "photo": "/testimonial-4.webp"
               },
               {
                 "id": "4",
                 "quote": "From the first call to the final day, everything felt effortless and thoughtfully arranged. The guides were friendly, the stays were beautiful, and we came home with memories we will treasure for years.",
-                "name": "Arjun Nair",
-                "role": "Kochi",
+                "name": "Robert Stark",
+                "role": "Las Vegas",
                 "rating": 5,
                 "photo": "/testimonial-2.webp"
               },
@@ -526,7 +526,7 @@
                 "id": "3",
                 "label": "Address",
                 "icon": "LuMapPin",
-                "lines": ["123 Travel Street,", "New Delhi, India"]
+                "lines": ["123 Travel Street, New York, USA"]
               }
             ],
             "copyright": "© 2026 Wanderly. All rights reserved.",
